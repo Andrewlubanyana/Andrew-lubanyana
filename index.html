@@ -24,6 +24,7 @@
 
     <!-- main style file -->
     <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/featured-projects.css">
   </head>
   <body>
     <div id="app">
@@ -459,6 +460,124 @@
                   <button class="more" @click="getPortfolioItems">Load more works</button>
                 </li> -->
               </ul>
+
+              <!-- featured projects -->
+              <div class="featured-projects">
+                <div class="featured-heading">
+                  <span class="subtitle">featured projects</span>
+                  <h3>Live products I'm building</h3>
+                </div>
+
+                <div class="featured-grid">
+                  <article class="project-card">
+                    <a class="project-img" href="https://fundanow.co.za" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                      <img src="assets/images/projects/fundanow.jpg" alt="" loading="lazy">
+                    </a>
+                    <div class="project-body">
+                      <span class="project-tag">EdTech &middot; SaaS</span>
+                      <h4>Fundanow</h4>
+                      <p class="project-lead">Live quizzes for South African classrooms, built around the CAPS curriculum.</p>
+                      <p>
+                        A teacher creates a classroom, adds questions or has AI write them from their own notes, and goes live. Learners join from any browser with a six-digit code, with no app, email or account needed. The teacher watches answers come in as they happen, then shares a leaderboard and downloads the marks.
+                      </p>
+                      <h5 class="project-sub">What I built</h5>
+                      <ul class="project-points">
+                        <li>Real-time quiz rooms over WebSockets, joinable by code, link or QR code</li>
+                        <li>AI question generation from uploaded material, mapped to CAPS, with daily usage limits</li>
+                        <li>Teacher accounts, Paystack subscriptions and printable permission letters</li>
+                        <li>Hosted on a server in South Africa with HTTPS, nightly backups and tested deploys on every push</li>
+                      </ul>
+                      <h5 class="project-sub">Built with</h5>
+                      <ul class="project-stack">
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>WebSockets</li>
+                        <li>SQLite</li>
+                        <li>Claude API</li>
+                        <li>Paystack</li>
+                        <li>Ubuntu VPS</li>
+                      </ul>
+                      <div class="project-links">
+                        <a class="project-link" href="https://fundanow.co.za" target="_blank" rel="noopener">
+                          Visit fundanow.co.za <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="project-card">
+                    <a class="project-img" href="https://www.medispot.co.za" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                      <img src="assets/images/projects/medispot.jpg" alt="" loading="lazy">
+                    </a>
+                    <div class="project-body">
+                      <span class="project-tag">HealthTech &middot; Web + Mobile</span>
+                      <h4>MediSpot</h4>
+                      <p class="project-lead">Find and book doctors in KwaZulu-Natal, online or in the app.</p>
+                      <p>
+                        Patients search by specialty, area or name, compare doctors' services and fees, and book a free slot that is confirmed straight away. Booking is always free for patients. Doctors list their practice, set when they're available and manage bookings on the website or the Android app, all with one account.
+                      </p>
+                      <h5 class="project-sub">What I built</h5>
+                      <ul class="project-points">
+                        <li>Doctor search by specialty and area, with doctor profiles and map locations</li>
+                        <li>Booking flow that only shows the times a doctor is actually free</li>
+                        <li>Doctor dashboard for availability, services, bookings, reviews and analytics</li>
+                        <li>Patient area, admin panel, and an Android app with messaging that shares the same accounts</li>
+                      </ul>
+                      <h5 class="project-sub">Built with</h5>
+                      <ul class="project-stack">
+                        <li>Next.js</li>
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Supabase</li>
+                        <li>Google Maps</li>
+                        <li>React Native (Expo)</li>
+                      </ul>
+                      <div class="project-links">
+                        <a class="project-link" href="https://www.medispot.co.za" target="_blank" rel="noopener">
+                          Visit medispot.co.za <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a class="project-link secondary" href="https://play.google.com/store/apps/details?id=com.medispot.co.za" target="_blank" rel="noopener">
+                          <i class="fa fa-android" aria-hidden="true"></i> Google Play
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="project-card">
+                    <a class="project-img" href="https://crispystatus.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                      <img src="assets/images/projects/crispystatus.jpg" alt="" loading="lazy">
+                    </a>
+                    <div class="project-body">
+                      <span class="project-tag">Web App &middot; PWA</span>
+                      <h4>Crispy Status</h4>
+                      <p class="project-lead">Sharp, blur-free WhatsApp Status videos, every time.</p>
+                      <p>
+                        WhatsApp heavily re-compresses Status videos, which makes them blurry. Instead of fighting that, Crispy Status encodes the video to the same resolution, bitrate and format WhatsApp aims for, so WhatsApp barely touches it. Everything runs on the user's own phone, and their videos are never uploaded.
+                      </p>
+                      <h5 class="project-sub">What I built</h5>
+                      <ul class="project-points">
+                        <li>In-browser video encoding with FFmpeg compiled to WebAssembly, plus WebCodecs where the browser supports it</li>
+                        <li>Encoding settings tuned to WhatsApp's target (640p, H.264)</li>
+                        <li>Installable app that works offline after the first load, also on Google Play</li>
+                        <li>Privacy-first design: no uploads and no server-side processing</li>
+                      </ul>
+                      <h5 class="project-sub">Built with</h5>
+                      <ul class="project-stack">
+                        <li>JavaScript</li>
+                        <li>FFmpeg.wasm</li>
+                        <li>WebCodecs</li>
+                        <li>Canvas</li>
+                        <li>Service Worker</li>
+                      </ul>
+                      <div class="project-links">
+                        <a class="project-link" href="https://crispystatus.com" target="_blank" rel="noopener">
+                          Visit crispystatus.com <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -662,7 +781,7 @@
                 </div>
               </div>
               <div class="col-lg-6">
-                © 2022- Lungile Andrew Lubanyana
+                &copy; 2022&ndash;<span v-text="new Date().getFullYear()">2026</span> Lungile Andrew Lubanyana
               </div>
             </div>
           </div>
